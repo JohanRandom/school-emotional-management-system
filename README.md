@@ -1,5 +1,7 @@
 # Sistema de Gestión Emocional Escolar
 
+![Sistema](screenshots/SIGEE.png)
+
 Aplicación de escritorio desarrollada en **Java (Swing) y MySQL** para gestionar el bienestar emocional de estudiantes en instituciones educativas.
 
 El sistema permite registrar diagnósticos emocionales, realizar seguimientos clínicos y generar consultas sobre el estado emocional de los estudiantes.
@@ -26,19 +28,14 @@ El sistema permite registrar diagnósticos emocionales, realizar seguimientos cl
 - JDBC
 - NetBeans
 
-## Estructura del proyecto
-src
-├ conexion
-├ dao
-├ modelo
-└ vista
+## Arquitectura
 
-El sistema utiliza una arquitectura básica separando:
+El sistema está organizado utilizando una arquitectura en capas:
 
-- conexión a base de datos
-- acceso a datos (DAO)
-- modelos
-- interfaz gráfica
+conexion → gestión de conexión a la base de datos  
+dao → acceso a datos (CRUD)  
+modelo → entidades del sistema  
+vista → interfaz gráfica desarrollada en Swing
 
 ## Base de datos
 
